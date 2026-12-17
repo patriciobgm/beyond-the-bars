@@ -1,0 +1,17 @@
+{
+  "battle_title": "REPLACE WITH SELECTED BATTLE TITLE",
+  "rapper_a": "Rapper Alpha",
+  "rapper_b": "Rapper Beta",
+  "youtube_url": "https://www.youtube.com/watch?v=REPLACE_ME",
+  "selection_reason": "Replace with the researcher's evidence-based reason.",
+  "rebuttal_similarity_threshold": 0.2,
+  "rhyme_settings": {
+    "suffix_length": 3,
+    "minimum_score": 0.67,
+    "near_rhyme_score": 0.6,
+    "use_cmudict": true
+  },
+  "top_results": 20,
+  "include_stopwords_in_frequency": false,
+  "colors": {"rapper_a": "#2563EB", "rapper_b": "#DC2626"}
+}

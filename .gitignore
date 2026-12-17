@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.venv-before-move/
+.ipynb_checkpoints/
+outputs/charts/*.png
+outputs/tables/*.csv
+outputs/reports/*.json
+outputs/reports/*.html
+outputs/reports/*.md
+!outputs/**/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/raw/*.csv
+!data/raw/transcript_template.csv
